@@ -25,8 +25,7 @@ Validator::apply(array $param, array $ruleset): array
 * is_ip_address
 ## Example
 ```php
-$validator = new Validator();
-$messages = $validator->apply(
+$messages = Validator::apply(
     $input_params_to_test,
     [
         'id'         => ['is_id_num'],
